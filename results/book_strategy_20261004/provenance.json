@@ -1,0 +1,146 @@
+{
+  "book": "Robert Carver, Leveraged Trading, Harriman House, 2019, chapters 6, 8, 10",
+  "sources": {
+    "book_resources": "https://www.systematicmoney.org/leveraged-trading-resources",
+    "breakout_reference": "https://github.com/robcarver17/pysystemtrade/blob/master/systems/provided/rules/breakout.py",
+    "position_opening": "https://docs.google.com/spreadsheets/d/1di2F0HR_Ca3uPOreb6knbFS_ojo-Y1Zn9DTcsAVVJdk/edit",
+    "position_adjustment": "https://docs.google.com/spreadsheets/d/1R9ylwxy8TlPaQtGsOxPF3r85JBpMROo8DVM3OsvQjfs/edit"
+  },
+  "source_access_date": "2026-10-04",
+  "contracts": {
+    "T": {
+      "input": "10年国债期货_5min_3年.xlsx",
+      "raw_rows": 41260,
+      "accepted_rows": 40953,
+      "raw_start": "2022-12-16 09:35:00",
+      "raw_end": "2026-04-24 15:15:00",
+      "accepted_start": "2022-12-16 09:35:00",
+      "accepted_end": "2026-04-24 15:15:00",
+      "rejected_dates": 6,
+      "rejected_rows": 307
+    },
+    "TL": {
+      "input": "30年国债期货_5min_2年.xlsx",
+      "raw_rows": 29114,
+      "accepted_rows": 28662,
+      "raw_start": "2023-12-13 09:35:00",
+      "raw_end": "2026-04-25 11:30:00",
+      "accepted_start": "2023-12-13 09:35:00",
+      "accepted_end": "2026-04-23 15:15:00",
+      "rejected_dates": 10,
+      "rejected_rows": 452
+    }
+  },
+  "train_start": "2024-04-01",
+  "train_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "candidate_grid": [
+    {
+      "horizons": [
+        20,
+        40,
+        80
+      ],
+      "buffer": 0.0,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    },
+    {
+      "horizons": [
+        20,
+        40,
+        80
+      ],
+      "buffer": 0.1,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    },
+    {
+      "horizons": [
+        20,
+        40,
+        80
+      ],
+      "buffer": 0.2,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    },
+    {
+      "horizons": [
+        40,
+        80,
+        160
+      ],
+      "buffer": 0.0,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    },
+    {
+      "horizons": [
+        40,
+        80,
+        160
+      ],
+      "buffer": 0.1,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    },
+    {
+      "horizons": [
+        40,
+        80,
+        160
+      ],
+      "buffer": 0.2,
+      "target_vol": 0.01,
+      "vol_floor": 0.005,
+      "max_notional": 1.0,
+      "vol_span_days": 20,
+      "vol_warmup_days": 5
+    }
+  ],
+  "selected": {
+    "horizons": [
+      40,
+      80,
+      160
+    ],
+    "buffer": 0.2,
+    "target_vol": 0.01,
+    "vol_floor": 0.005,
+    "max_notional": 1.0,
+    "vol_span_days": 20,
+    "vol_warmup_days": 5
+  },
+  "selection": "equal-capital common-date pooled training daily equity-return Sharpe at 1 bp; within 0.10 of best, minimize training turnover, then name",
+  "training_selection_universe": [
+    "T",
+    "TL"
+  ],
+  "cost_bps_per_side": [
+    0,
+    1,
+    3
+  ],
+  "initial_capital": 1.0,
+  "reinvestment": false,
+  "risk_estimator": "20 accepted-session spans of intraday return EWM std; minimum 5 sessions; annual factor 252*51",
+  "validation_status": "retrospective temporal split; source snapshot previously observed; no pristine or prospective holdout",
+  "source_status": "unknown vendor/roll adjustment; fractional quantity; no margin, integer lots, actual fill or interest model",
+  "adaptation": "5-minute rather than daily horizons; gap-excluded return index; flat lunch/overnight; fixed initial capital; notional cap and volatility floor"
+}

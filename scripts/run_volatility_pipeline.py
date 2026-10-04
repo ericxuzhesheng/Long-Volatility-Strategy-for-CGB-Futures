@@ -115,7 +115,16 @@ def main():
     parser.add_argument("--contract", type=str, default="ALL", choices=["T", "TL", "ALL"], help="Contract to run")
     parser.add_argument("--start-date", type=str, default="2024-01-01", help="Backtest start date")
     parser.add_argument("--run-grid-search", action="store_true", help="Run grid search for parameter optimization")
+    parser.add_argument("--legacy-in-sample", action="store_true", help="Explicitly reproduce the superseded zero-cost historical engine")
     args = parser.parse_args()
+
+    if not args.legacy_in_sample:
+        if args.run_grid_search or args.start_date != "2024-01-01":
+            parser.error("The book strategy uses a declared split/grid. Use --legacy-in-sample only to reproduce historical results.")
+        from scripts.run_book_research import main as run_book
+        run_book(["--contract", args.contract])
+        return
+    print("WARNING: historical engine only; zero costs, same-close assumptions, full-sample search. Not validated research results.")
     
     setup_cn_font()
     ensure_dir("results/tables")

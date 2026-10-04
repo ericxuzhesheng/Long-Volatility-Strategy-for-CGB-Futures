@@ -1,0 +1,7 @@
+date,rows,invalid_ohlc_rows,reasons
+2025-12-29,50,0,incomplete_or_unexpected_session
+2025-12-31,49,0,incomplete_or_unexpected_session
+2026-01-15,53,0,duplicate_timestamp;incomplete_or_unexpected_session
+2026-01-19,50,0,incomplete_or_unexpected_session
+2026-01-27,53,0,duplicate_timestamp;incomplete_or_unexpected_session
+2026-01-29,52,0,duplicate_timestamp;incomplete_or_unexpected_session

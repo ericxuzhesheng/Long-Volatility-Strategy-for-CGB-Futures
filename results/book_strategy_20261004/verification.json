@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "selected holdout ledgers independently reconstructed from prices and inventory; daily metrics and training scores independently recalculated",
+  "contracts": {
+    "T": {
+      "bars_reconstructed": 15708,
+      "daily_rows": 308,
+      "cost_path_equal": true,
+      "buffer_turnover_reduction": 0.12519109391642325,
+      "annualized_return": -0.0748273346281436
+    },
+    "TL": {
+      "bars_reconstructed": 15657,
+      "daily_rows": 307,
+      "cost_path_equal": true,
+      "buffer_turnover_reduction": 0.1254143400431914,
+      "annualized_return": -0.0188003521259786
+    }
+  },
+  "training_candidates_checked": 6
+}

@@ -52,7 +52,8 @@ class DataLoader:
                 mapping[c] = "open_interest"
         return mapping
 
-    def load_data(self) -> pd.DataFrame:
+    def load_data(self, preserve_quality_issues: bool = False) -> pd.DataFrame:
+        """Optionally retain invalid/duplicate timestamps for an explicit audit gate."""
         if not os.path.exists(self.file_path):
             # Try to look in data/raw
             alt_path = os.path.join("data", "raw", os.path.basename(self.file_path))
@@ -103,8 +104,9 @@ class DataLoader:
             )
 
         data["datetime"] = pd.to_datetime(data["datetime"], errors="coerce")
-        data = data.dropna(subset=["datetime"]).sort_values("datetime")
-        data = data.drop_duplicates(subset=["datetime"], keep="last")
+        data = data.sort_values("datetime")
+        if not preserve_quality_issues:
+            data = data.dropna(subset=["datetime"]).drop_duplicates(subset=["datetime"], keep="last")
         
         for c in ["open", "high", "low", "close", "volume", "open_interest"]:
             if c in data.columns:

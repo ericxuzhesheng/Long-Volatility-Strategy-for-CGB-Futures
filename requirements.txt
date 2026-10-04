@@ -3,6 +3,8 @@ numpy
 matplotlib
 openpyxl
 scikit-learn
-talib
+TA-Lib
 tqdm
 joblib
+tabulate
+pytest

@@ -17,3 +17,6 @@ results/tables/*
 !results/tables/.gitkeep
 !results/figures/.gitkeep
 !data/processed/.gitkeep
+!results/repair_20261004/*.csv
+!results/book_strategy_20261004/*.csv
+.pytest_cache/

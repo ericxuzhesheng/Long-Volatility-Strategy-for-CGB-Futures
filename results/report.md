@@ -1,4 +1,5 @@
 # Long-Volatility Strategy Research Report
+> 已被 [2026-10-04 方法修复与冻结数据检验](repair_20261004/report.md) 取代。以下原始数字保留为历史证据；零费用、样本内筛选和未经质量校验的连续数据不能证明可交易盈利。
 Generated at: 2026-04-24 17:00:40
 
 ## 1. Strategy Overview
@@ -27,7 +28,7 @@ This project implements a **long-volatility timing proxy** for CGB Futures (T & 
 - **Data Frequency**: 5-minute OHLC.
 - **Indicators**: TA-Lib NATR (Normalized ATR) with SMA smoothing.
 - **Backtest Start**: 2024-01-01.
-- **Execution**: `shift(1)` applied to positions to prevent look-ahead bias.
+- **Execution**: legacy `shift(1)` close-to-close approximation; this does not establish executable next-open fills.
 - **Grid Search**: In-sample parameter optimization for each contract independently.
 
 ## 5. Disclaimer

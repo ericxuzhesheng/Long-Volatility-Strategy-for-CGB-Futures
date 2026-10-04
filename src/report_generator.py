@@ -24,6 +24,7 @@ class ReportGenerator:
         report_path = os.path.join(self.output_dir, "report.md")
         
         content = f"""# Long-Volatility Strategy Research Report
+> SUPERSEDED HISTORICAL ENGINE: zero costs and in-sample selection. Current validated research: [repair report](repair_20261004/report.md).
 Generated at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}
 
 ## 1. Strategy Overview
@@ -54,7 +55,7 @@ This project implements a **long-volatility timing proxy** for CGB Futures (T & 
 - **Data Frequency**: 5-minute OHLC.
 - **Indicators**: TA-Lib NATR (Normalized ATR) with SMA smoothing.
 - **Backtest Start**: 2024-01-01.
-- **Execution**: `shift(1)` applied to positions to prevent look-ahead bias.
+- **Execution**: legacy `shift(1)` close-to-close approximation; this does not establish executable next-open fills.
 - **Grid Search**: In-sample parameter optimization for each contract independently.
 
 ## 5. Disclaimer

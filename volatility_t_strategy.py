@@ -719,5 +719,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit("This historical monolith is superseded. Run python scripts/run_book_research.py instead; historical source is retained for audit.")
 

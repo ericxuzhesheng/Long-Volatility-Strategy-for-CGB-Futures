@@ -1,0 +1,11 @@
+date,rows,invalid_ohlc_rows,reasons
+2025-12-29,50,0,incomplete_or_unexpected_session
+2025-12-30,51,10,invalid_ohlc
+2025-12-31,49,10,invalid_ohlc;incomplete_or_unexpected_session
+2026-01-05,51,15,invalid_ohlc
+2026-01-06,51,15,invalid_ohlc
+2026-01-07,51,18,invalid_ohlc
+2026-01-08,51,24,invalid_ohlc
+2026-03-12,47,0,incomplete_or_unexpected_session
+2026-04-24,50,0,incomplete_or_unexpected_session
+2026-04-25,1,0,weekend;incomplete_or_unexpected_session
