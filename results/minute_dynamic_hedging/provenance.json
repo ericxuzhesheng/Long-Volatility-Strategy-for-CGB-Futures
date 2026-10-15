@@ -1,0 +1,170 @@
+{
+  "frequency": "1min",
+  "products": [
+    "TS",
+    "TF",
+    "T",
+    "TL"
+  ],
+  "latest_completed_trade_date": "2026-09-30",
+  "data_retrieved_at": "2026-10-04T15:46:08.004488+08:00",
+  "data_sources": {
+    "tushare": "https://tushare.pro/document/2?doc_id=313",
+    "akshare": "https://akshare.akfamily.xyz/data/futures/futures.html"
+  },
+  "coverage": [
+    {
+      "product": "TS",
+      "current_contract": "TS2612.CFX",
+      "minute_rows": 213180,
+      "start": "2023-04-21 09:31:00",
+      "end": "2026-09-30 15:15:00",
+      "expected_days": 836,
+      "complete_days": 836,
+      "missing_days": 0,
+      "partial_days": 0,
+      "tushare_rows": 214016,
+      "akshare_rows": 1023,
+      "cross_source_overlap": 1023,
+      "cross_source_max_price_difference": 0.012000000000000455,
+      "rolls": 14,
+      "failed_segments": [],
+      "latest_date_present": true,
+      "latest_session_complete": true,
+      "eligible_replication_days": 836
+    },
+    {
+      "product": "TF",
+      "current_contract": "TF2612.CFX",
+      "minute_rows": 213180,
+      "start": "2023-04-21 09:31:00",
+      "end": "2026-09-30 15:15:00",
+      "expected_days": 836,
+      "complete_days": 836,
+      "missing_days": 0,
+      "partial_days": 0,
+      "tushare_rows": 214016,
+      "akshare_rows": 1023,
+      "cross_source_overlap": 1023,
+      "cross_source_max_price_difference": 0.015000000000000568,
+      "rolls": 14,
+      "failed_segments": [],
+      "latest_date_present": true,
+      "latest_session_complete": true,
+      "eligible_replication_days": 836
+    },
+    {
+      "product": "T",
+      "current_contract": "T2612.CFX",
+      "minute_rows": 213180,
+      "start": "2023-04-21 09:31:00",
+      "end": "2026-09-30 15:15:00",
+      "expected_days": 836,
+      "complete_days": 836,
+      "missing_days": 0,
+      "partial_days": 0,
+      "tushare_rows": 214016,
+      "akshare_rows": 1023,
+      "cross_source_overlap": 1023,
+      "cross_source_max_price_difference": 0.025000000000005684,
+      "rolls": 14,
+      "failed_segments": [],
+      "latest_date_present": true,
+      "latest_session_complete": true,
+      "eligible_replication_days": 836
+    },
+    {
+      "product": "TL",
+      "current_contract": "TL2612.CFX",
+      "minute_rows": 212925,
+      "start": "2023-04-24 09:31:00",
+      "end": "2026-09-30 15:15:00",
+      "expected_days": 836,
+      "complete_days": 835,
+      "missing_days": 1,
+      "partial_days": 0,
+      "tushare_rows": 213760,
+      "akshare_rows": 1023,
+      "cross_source_overlap": 1023,
+      "cross_source_max_price_difference": 0.07000000000000739,
+      "rolls": 14,
+      "failed_segments": [],
+      "latest_date_present": true,
+      "latest_session_complete": true,
+      "eligible_replication_days": 815
+    }
+  ],
+  "book": "Nassim Nicholas Taleb, Dynamic Hedging, Wiley, 1997; risk framework, not a literal book strategy reproduction",
+  "model": "zero-rate Black-76 European straddle; one-day trading-time expiry; theoretical initial cash; no market option trades or IV",
+  "sigma": "same-concrete-contract daily return EWM std; span/minimum 20; sqrt(252); floor 0.001; strictly prior date",
+  "policies": [
+    {
+      "name": "every_1min",
+      "interval": 1,
+      "delta_band": 0.0
+    },
+    {
+      "name": "every_5min",
+      "interval": 5,
+      "delta_band": 0.0
+    },
+    {
+      "name": "every_15min",
+      "interval": 15,
+      "delta_band": 0.0
+    },
+    {
+      "name": "delta_band_0.05",
+      "interval": 1,
+      "delta_band": 0.05
+    },
+    {
+      "name": "delta_band_0.10",
+      "interval": 1,
+      "delta_band": 0.1
+    }
+  ],
+  "selection": "lowest equal-market common-date training RMSE after 1 bp; deterministic name tie break",
+  "train_start": "2024-01-01",
+  "train_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "selected_policy": {
+    "name": "every_5min",
+    "interval": 5,
+    "delta_band": 0.0
+  },
+  "execution": "opening initial delta; previous close Greeks to next open; lunch inventory and gap PnL; final close liquidation",
+  "quantities": "fractional futures; multiplier from fut_basic; costs 0/1/3 bp; no interest or margin model",
+  "reconciliation": [
+    {
+      "product": "TS",
+      "matched_contract_dates": 836,
+      "mismatched_dates": 200,
+      "max_ohlc_difference": 0.054000000000002046,
+      "max_volume_difference": 11.0
+    },
+    {
+      "product": "TF",
+      "matched_contract_dates": 836,
+      "mismatched_dates": 181,
+      "max_ohlc_difference": 0.025000000000005684,
+      "max_volume_difference": 4.0
+    },
+    {
+      "product": "T",
+      "matched_contract_dates": 836,
+      "mismatched_dates": 220,
+      "max_ohlc_difference": 0.06499999999999773,
+      "max_volume_difference": 11.0
+    },
+    {
+      "product": "TL",
+      "matched_contract_dates": 835,
+      "mismatched_dates": 278,
+      "max_ohlc_difference": 0.20000000000000284,
+      "max_volume_difference": 13.0
+    }
+  ],
+  "interpretation": "replication error and cost, not market long-volatility PnL; retrospective evaluation",
+  "research_source_policy": "Tushare only; AKShare crosschecks, never fills missing bars"
+}

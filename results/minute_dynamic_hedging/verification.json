@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "verified_at": "2026-10-04T16:16:29.333557+08:00",
+  "scope": "all selected 1-bp holdout cashflows reconstructed from prices/units; all five training scores independently recomputed",
+  "products": [
+    {
+      "product": "TS",
+      "reconstructed_bars": 108120,
+      "reconstructed_days": 424,
+      "cash_and_statistics": "passed"
+    },
+    {
+      "product": "TF",
+      "reconstructed_bars": 108120,
+      "reconstructed_days": 424,
+      "cash_and_statistics": "passed"
+    },
+    {
+      "product": "T",
+      "reconstructed_bars": 108120,
+      "reconstructed_days": 424,
+      "cash_and_statistics": "passed"
+    },
+    {
+      "product": "TL",
+      "reconstructed_bars": 108120,
+      "reconstructed_days": 424,
+      "cash_and_statistics": "passed"
+    }
+  ],
+  "common_training_dates": 242,
+  "training_candidates": 5
+}

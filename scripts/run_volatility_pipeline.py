@@ -112,7 +112,7 @@ def run_contract_pipeline(contract_code, args):
 
 def main():
     parser = argparse.ArgumentParser(description="Long-Volatility Strategy for CGB Futures Pipeline")
-    parser.add_argument("--contract", type=str, default="ALL", choices=["T", "TL", "ALL"], help="Contract to run")
+    parser.add_argument("--contract", type=str, default="ALL", choices=["TS", "TF", "T", "TL", "ALL"], help="Contract to run")
     parser.add_argument("--start-date", type=str, default="2024-01-01", help="Backtest start date")
     parser.add_argument("--run-grid-search", action="store_true", help="Run grid search for parameter optimization")
     parser.add_argument("--legacy-in-sample", action="store_true", help="Explicitly reproduce the superseded zero-cost historical engine")
@@ -120,10 +120,12 @@ def main():
 
     if not args.legacy_in_sample:
         if args.run_grid_search or args.start_date != "2024-01-01":
-            parser.error("The book strategy uses a declared split/grid. Use --legacy-in-sample only to reproduce historical results.")
-        from scripts.run_book_research import main as run_book
-        run_book(["--contract", args.contract])
+            parser.error("The minute research uses a declared split/grid. Use --legacy-in-sample only to reproduce historical results.")
+        from scripts.run_minute_research import main as run_minute
+        run_minute(["--contract", args.contract])
         return
+    if args.contract in {"TS", "TF"}:
+        parser.error("The historical workbook engine only supports T and TL.")
     print("WARNING: historical engine only; zero costs, same-close assumptions, full-sample search. Not validated research results.")
     
     setup_cn_font()

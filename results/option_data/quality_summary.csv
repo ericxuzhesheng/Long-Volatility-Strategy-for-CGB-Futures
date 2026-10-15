@@ -1,0 +1,4 @@
+product,verified_daily_rows,verified_minute_rows,matched_minute_daily_dates,minute_dates_without_daily,cross_frequency_mismatched_dates,max_ohlc_difference_including_snapshot,regular_ohlc_mismatched_dates,regular_open_mismatched_dates,regular_close_mismatched_dates,max_regular_ohlc_difference,max_volume_difference,max_oi_difference,zero_volume_minute_fraction,zero_price_minute_fraction
+IO,371259,402952,1672,0,471,120.8,799,750,0,30.0,27.0,5003.0,0.023025074946891936,0.0
+HO,154757,402952,1672,0,1000,43.99999999999999,419,382,0,19.4,20.0,3806.0,0.11767902876769441,0.0
+MO,234884,402952,1672,0,440,90.19999999999999,1113,1033,0,40.0,43.0,5779.0,0.014810697055728721,0.0

@@ -1,0 +1,76 @@
+{
+  "status": "complete",
+  "retrieved_at": "2026-10-04T18:07:33.507196+08:00",
+  "frequency": [
+    "daily",
+    "1min"
+  ],
+  "latest_completed_trade_date": "2026-09-30",
+  "daily_scope": "all returned CFFEX IO/HO/MO contracts, including expired contracts",
+  "minute_scope": "previous open-date volume top 1 per product and call/put; positive quotes and volume; target-date listed; not full chain or matched straddles",
+  "requested_daily_start": "2019-12-23",
+  "requested_minute_start": "2023-04-21",
+  "requested_end": "2026-10-04",
+  "tushare_version": "1.4.29",
+  "sources": {
+    "contracts": "https://tushare.pro/document/2?doc_id=158",
+    "daily": "https://tushare.pro/document/2?doc_id=159",
+    "minute": "https://tushare.pro/document/2?doc_id=341"
+  },
+  "coverage": [
+    {
+      "product": "IO",
+      "daily_rows": 371259,
+      "daily_contracts": 4837,
+      "daily_start": "2019-12-23",
+      "daily_end": "2026-09-30",
+      "minute_rows": 402952,
+      "minute_contracts": 373,
+      "minute_start": "2023-04-21 09:30:00",
+      "minute_end": "2026-09-30 15:00:00",
+      "selected_contract_dates": 1672,
+      "complete_contract_dates": 1672,
+      "missing_contract_dates": 0,
+      "zero_volume_minutes": 9278,
+      "zero_price_minutes": 0
+    },
+    {
+      "product": "HO",
+      "daily_rows": 154757,
+      "daily_contracts": 2286,
+      "daily_start": "2022-12-19",
+      "daily_end": "2026-09-30",
+      "minute_rows": 402952,
+      "minute_contracts": 328,
+      "minute_start": "2023-04-21 09:30:00",
+      "minute_end": "2026-09-30 15:00:00",
+      "selected_contract_dates": 1672,
+      "complete_contract_dates": 1672,
+      "missing_contract_dates": 0,
+      "zero_volume_minutes": 47419,
+      "zero_price_minutes": 0
+    },
+    {
+      "product": "MO",
+      "daily_rows": 234884,
+      "daily_contracts": 3257,
+      "daily_start": "2022-07-22",
+      "daily_end": "2026-09-30",
+      "minute_rows": 402952,
+      "minute_contracts": 438,
+      "minute_start": "2023-04-21 09:30:00",
+      "minute_end": "2026-09-30 15:00:00",
+      "selected_contract_dates": 1672,
+      "complete_contract_dates": 1672,
+      "missing_contract_dates": 0,
+      "zero_volume_minutes": 5968,
+      "zero_price_minutes": 0
+    }
+  ],
+  "invalid_daily_rows": 88278,
+  "invalid_minute_rows": 0,
+  "missing_daily_dates": [],
+  "failures": [],
+  "amount_units": "opt_daily documents 10,000 CNY; opt_mins unit unspecified in documentation; preserved without conversion",
+  "interpretation": "observed option OHLC, not bid/ask or guaranteed executable premiums; cannot stand in for Treasury-futures options"
+}

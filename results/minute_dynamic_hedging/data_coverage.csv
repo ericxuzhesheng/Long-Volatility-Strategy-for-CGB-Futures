@@ -1,0 +1,5 @@
+product,current_contract,minute_rows,start,end,expected_days,complete_days,missing_days,partial_days,tushare_rows,akshare_rows,cross_source_overlap,cross_source_max_price_difference,rolls,latest_date_present,latest_session_complete,eligible_replication_days
+TS,TS2612.CFX,213180,2023-04-21 09:31:00,2026-09-30 15:15:00,836,836,0,0,214016,1023,1023,0.012000000000000455,14,True,True,836
+TF,TF2612.CFX,213180,2023-04-21 09:31:00,2026-09-30 15:15:00,836,836,0,0,214016,1023,1023,0.015000000000000568,14,True,True,836
+T,T2612.CFX,213180,2023-04-21 09:31:00,2026-09-30 15:15:00,836,836,0,0,214016,1023,1023,0.025000000000005684,14,True,True,836
+TL,TL2612.CFX,212925,2023-04-24 09:31:00,2026-09-30 15:15:00,836,835,1,0,213760,1023,1023,0.07000000000000739,14,True,True,815

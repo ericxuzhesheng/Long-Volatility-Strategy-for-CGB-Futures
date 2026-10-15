@@ -1,0 +1,5 @@
+product,matched_contract_dates,mismatched_dates,max_ohlc_difference,max_volume_difference
+TS,836,200,0.054000000000002046,11.0
+TF,836,181,0.025000000000005684,4.0
+T,836,220,0.06499999999999773,11.0
+TL,835,278,0.20000000000000284,13.0

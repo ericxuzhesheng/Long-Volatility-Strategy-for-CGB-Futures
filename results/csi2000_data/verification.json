@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "verified_at": "2026-10-04T20:36:53.930114+08:00",
+  "acquisition_status": "partial",
+  "assets": 15,
+  "daily_rows": 12737,
+  "minute_rows": 2324204,
+  "invalid_daily_rows": 1,
+  "index_minute_unavailable": true,
+  "checks": [
+    "row counts, unique asset/date keys and provider source",
+    "daily/minute volume and amount units",
+    "metadata benchmark, publication and listing bounds",
+    "positive finite prices and nonnegative activity",
+    "minute timestamps, saved session coverage and fund adjustment factors",
+    "minute to daily differences retained without overwriting"
+  ],
+  "limitations": "Structural audit passed; source discrepancies and unavailable index minutes remain. Passing does not imply executable quotes or historical universe completeness."
+}

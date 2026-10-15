@@ -1,0 +1,6 @@
+policy,common_training_days,training_rmse_bps,selected
+every_5min,242,8.083726284082145,True
+every_15min,242,8.480757029029395,False
+delta_band_0.10,242,8.658086111817143,False
+delta_band_0.05,242,9.585456310996562,False
+every_1min,242,10.600811705007816,False

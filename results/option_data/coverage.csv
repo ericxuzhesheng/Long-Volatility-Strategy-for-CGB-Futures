@@ -1,0 +1,4 @@
+product,daily_rows,daily_contracts,daily_start,daily_end,minute_rows,minute_contracts,minute_start,minute_end,selected_contract_dates,complete_contract_dates,missing_contract_dates,zero_volume_minutes,zero_price_minutes
+IO,371259,4837,2019-12-23,2026-09-30,402952,373,2023-04-21 09:30:00,2026-09-30 15:00:00,1672,1672,0,9278,0
+HO,154757,2286,2022-12-19,2026-09-30,402952,328,2023-04-21 09:30:00,2026-09-30 15:00:00,1672,1672,0,47419,0
+MO,234884,3257,2022-07-22,2026-09-30,402952,438,2023-04-21 09:30:00,2026-09-30 15:00:00,1672,1672,0,5968,0

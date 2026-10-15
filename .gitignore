@@ -10,7 +10,7 @@ data/processed/*
 results/figures/*
 results/tables/*
 *.log
-# *.xlsx (Removed to allow uploading CGB data)
+# Market inputs are local Parquet; the old Excel snapshots have been removed.
 *.csv
 !results/report.md
 !README.md
@@ -20,3 +20,9 @@ results/tables/*
 !results/repair_20261004/*.csv
 !results/book_strategy_20261004/*.csv
 .pytest_cache/
+/data/market/
+!results/minute_dynamic_hedging/*.csv
+/results/minute_dynamic_hedging/*.parquet
+/results/minute_dynamic_hedging/episodes.csv
+!results/option_data/*.csv
+!results/csi2000_data/*.csv
