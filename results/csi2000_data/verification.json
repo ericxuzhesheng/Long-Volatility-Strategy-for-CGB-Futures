@@ -1,10 +1,10 @@
 {
   "status": "passed",
-  "verified_at": "2026-12-03T12:58:05.370076+08:00",
+  "verified_at": "2026-12-04T22:34:24.131385+08:00",
   "acquisition_status": "partial",
   "assets": 15,
-  "daily_rows": 13337,
-  "minute_rows": 2459164,
+  "daily_rows": 13367,
+  "minute_rows": 2465912,
   "invalid_daily_rows": 1,
   "index_minute_unavailable": true,
   "checks": [
@@ -24,16 +24,16 @@
     "interval": "1min",
     "timezone": "Asia/Shanghai",
     "status": "complete_regular_minute_ohlc",
-    "calendar_sessions": 801,
-    "point_rows": 193041,
+    "calendar_sessions": 803,
+    "point_rows": 193523,
     "start": "2023-08-11 09:30:00",
-    "end": "2026-12-02 15:00:00",
+    "end": "2026-12-04 15:00:00",
     "points_per_day": 241,
     "regular_minutes_per_day": 240,
-    "full_ohlc_rows": 192285,
+    "full_ohlc_rows": 192767,
     "full_ohlc_start": "2023-08-11 09:31:00",
-    "full_ohlc_end": "2026-12-02 15:00:00",
-    "full_ohlc_complete_days": 801,
+    "full_ohlc_end": "2026-12-04 15:00:00",
+    "full_ohlc_complete_days": 803,
     "daily_close_max_absolute_difference": 0.0,
     "max_absolute_relative_volume_difference": 3.0504759782371485e-08,
     "max_absolute_relative_amount_difference": 3.305842555811444e-08,
@@ -51,10 +51,10 @@
     "kline_endpoint": "https://quota-h.10jqka.com.cn/fuyao/common_hq_aggr/quote/v1/single_kline",
     "independent_source": "https://wap.eastmoney.com/quote/stock/2.932000.html",
     "fields": "close and activity are the original Tonghuashun minute observations. open, high, low and bar_close are the native OHLC from ohlc_source. The Tonghuashun 09:30 observation is an opening snapshot. Where TongdaXin supplies regular bars only, snapshot OHLC and Tonghuashun-specific bar activity remain null.",
-    "verified_at": "2026-12-03T17:31:41.092149+08:00",
+    "verified_at": "2026-12-04T22:35:28.636211+08:00",
     "full_ohlc_complete_days_definition": "All 240 regular session minutes have native OHLC; the 09:30 opening snapshot is counted separately.",
-    "regular_ohlc_rows": 192240,
-    "snapshot_0930_ohlc_days": 45,
+    "regular_ohlc_rows": 192720,
+    "snapshot_0930_ohlc_days": 47,
     "snapshot_0930_points_only_days": 756,
     "tdx_ohlc": {
       "market": 62,
@@ -89,5 +89,5 @@
       }
     }
   },
-  "scope_note": "Primary tables describe Tushare coverage. supplemental_index_minutes describes the locally available Tonghuashun and TongdaXin index data."
+  "scope_note": "Primary tables describe Tushare coverage. supplemental_index_minutes describes locally available Tonghuashun and TongdaXin index data."
 }
