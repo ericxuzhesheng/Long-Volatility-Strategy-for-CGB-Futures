@@ -1,4 +1,4 @@
 product,verified_daily_rows,verified_minute_rows,matched_minute_daily_dates,minute_dates_without_daily,cross_frequency_mismatched_dates,max_ohlc_difference_including_snapshot,regular_ohlc_mismatched_dates,regular_open_mismatched_dates,regular_close_mismatched_dates,max_regular_ohlc_difference,max_volume_difference,max_oi_difference,zero_volume_minute_fraction,zero_price_minute_fraction
-IO,383793,427534,1774,0,496,120.8,860,808,0,30.0,27.0,5102.0,0.02332446074464253,0.0
-HO,161898,427534,1774,0,1055,43.99999999999999,458,418,0,19.4,20.0,3806.0,0.11721173052903394,0.0
-MO,249931,427534,1774,0,464,90.19999999999999,1202,1120,0,43.0,43.0,5779.0,0.014522821576763486,0.0
+IO,383793,428016,1776,0,498,120.8,861,808,0,30.0,27.0,7865.0,0.023365948936488357,0.0
+HO,161898,428016,1776,0,1057,43.99999999999999,459,418,0,19.4,20.0,4525.0,0.1176825165414377,0.0
+MO,249931,428016,1776,0,466,90.19999999999999,1204,1121,0,43.0,43.0,11735.0,0.014529830660536055,0.0
