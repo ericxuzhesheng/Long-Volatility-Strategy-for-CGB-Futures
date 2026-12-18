@@ -1,10 +1,10 @@
 {
   "status": "passed",
-  "verified_at": "2026-12-18T17:24:14.656015+08:00",
+  "verified_at": "2026-12-18T17:32:02.632643+08:00",
   "acquisition_status": "partial",
   "assets": 15,
   "daily_rows": 13517,
-  "minute_rows": 2496278,
+  "minute_rows": 2499652,
   "invalid_daily_rows": 1,
   "index_minute_unavailable": true,
   "checks": [
